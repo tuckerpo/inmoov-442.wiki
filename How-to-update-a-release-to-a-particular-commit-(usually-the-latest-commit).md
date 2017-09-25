@@ -1,10 +1,10 @@
-`git tag -d <tagname>
+`git tag -d <tagname>`
 
-git push origin :refs/tags/<tagname>
+`git push origin :refs/tags/<tagname>`
 
-git tag <tagname> <commitId>
+`git tag <tagname> <commitId>`
 
-git push origin <tagname>`
+`git push origin <tagname>`
 
 Line 1 removes the tag in local env.
 
