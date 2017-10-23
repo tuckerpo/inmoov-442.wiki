@@ -32,7 +32,8 @@ Then use that id to specify which body joint to change the position of and chang
 
 Note that it may be useful to utilize a small offset value like 0.04 to move the joints. 
 
-Finally, call notifyKinematicStateChange(true); on the particular body item that was just manipulated. 
+Finally, call notifyKinematicStateChange(true); on the particular body item that was just manipulated.
+ 
 `e.g. bodyItems[i]->notifyKinematicStateChange(true);`
 
 You can test your changes by copying InMoovPlugin.cpp to choreonoid/sample/MVP and following the Build and run Choreonoid instructions in the ReadMe.
