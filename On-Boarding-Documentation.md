@@ -30,7 +30,7 @@ Then use that id to specify which body joint to change the position of and chang
 
 `e.g. body->joint(LLEG_HIP_Y)->q() += dq;`
 
-Note that it may be useful to utilize a small offset value like 0.04 to move the joints. 
+Note that joint names can be found by clicking on the robot's joints in the simulator, and that it may be useful to utilize a small offset value like 0.04 to move the joints. 
 
 Finally, call notifyKinematicStateChange(true); on the particular body item that was just manipulated.
  
