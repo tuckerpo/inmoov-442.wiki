@@ -17,7 +17,5 @@ we statically include in development.
 
 2 Team Roles
 Nse Obot - Kinematics logic, team lead
-Tucker Polomik - Kinematics/embedded/engineering
-Aman Mittal - Kinematics Do Om - Graphics/UI
-Simon Wei - Graphics/Kinematics
+Simon Mai - Graphics/Kinematics
 William Sherwood - Graphics/UI
