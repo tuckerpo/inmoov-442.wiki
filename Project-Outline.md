@@ -16,6 +16,6 @@ way for people to test all sorts of different parts, instead of just solely what
 we statically include in development.
 
 2 Team Roles
-Nse Obot - Kinematics logic, team lead
-Simon Mai - Graphics/Kinematics
-William Sherwood - Graphics/UI
+* Nse Obot - Kinematics logic, team lead
+* Simon Mai - Graphics/Kinematics
+* William Sherwood - Graphics/UI
