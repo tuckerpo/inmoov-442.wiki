@@ -55,6 +55,9 @@ Note* In theory this monolithic software architecture makes initial development 
 By presenting our foray into developing software for humanoid robots, we hope to lower the barrier of entry for humanoid robotics developers. In addition, if time allows, we would like to contribute to the InMoov project by integrating the stl files for the InMoov robot into a model and having it available for other developers or even non-technical users to interact with and build upon. 
 
 Team Roles
+
 Nse Obot - Kinematics logic, team lead
+
 Simon Wei - Graphics/Kinematics
+
 William Sherwood – Graphics
