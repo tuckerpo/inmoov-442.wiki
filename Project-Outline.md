@@ -1,4 +1,4 @@
-**CSE442: Software Engineering InMoov Team Contract Revision 3**
+**CSE442: Software Engineering InMoov Team Contract Revision 3 11/7/17**
 
 **Nse Obot, William Sherwood, Simon Wei**
 
