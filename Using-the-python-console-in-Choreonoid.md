@@ -1,3 +1,7 @@
-import subprocess
+To use python scripts first:
 
-subprocess.check_output("(python ../inmoov-442/scripts/newModel.py InMoov TStoLowLeftV1 ../inmoov-442/STLFiles/Low\ Stomach/Low-Stomach/TStoLowLeftV1.stl)",shell=True)
+`import subprocess`
+
+then scripts can be called using the following format:
+
+`subprocess.check_output("(python <scriptLocation/scriptName.py> <arg1> <arg2> .......)",shell=True)`
